@@ -1,0 +1,12 @@
+{
+  "name": "monoplay-qr-campaign",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node campaign-server.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
